@@ -40,10 +40,44 @@
             padding-left: 8px;
             border-left: 4px solid var(--brand);
         }
+
+        .timeline li {
+            padding: 0 0 24px 24px;
+            border-left: 4px solid var(--brand);
+        }
+
+        .timeline li:nth-child(2) {
+            border-color: #1f95f2;
+        }
+
+        .timeline li:nth-child(3) {
+            border-color: #4aaf50;
+        }
+
+        .timeline li:nth-child(4) {
+            border-color: #febf05;
+        }
+
+        .timeline p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .timeline li:nth-child(2) {
+            border-color: #1f95f2;
+        }
+
+        .timeline li:nth-child(3) {
+            border-color: #4aaf50;
+        }
+
+        .timeline li:nth-child(4) {
+            border-color: #febf05;
+        }
     </style>
 </head>
 
-<body>
+<body data-spy="scroll" data-target="#nav" data-offset="90">
     <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
         <div class="container">
             <a class="navbar-brand" href="#home">Whiskers Cafe</a>
@@ -125,13 +159,41 @@
                         <h5>Cappuccino</h5>
                         <p>One shot of espresso, hot milk and a thick cap of foam. A classic for slow mornings.</p>
                     </div>
-                    <footer class="py-4 text-center">&copy; <span id="year"></span> Whiskers Cafe. A pretend cafe built
-                        with HTML,
-                        CSS,
-                        Bootstrap and JavaScript.</footer>
+                    <ol class="timeline list-unstyled">
+                        <li>
+                            <p class="label mb-1">Step 1</p>
+                            <h5>A tiny cart</h5>
+                            <p>Mia and her friend Leo started with one cart and one coffee machine. They wanted a place
+                                where people could
+                                slow down for five minutes.</p>
+                        </li>
+                        <li>
+                            <p class="label mb-1">Step 2</p>
+                            <h5>A real shop</h5>
+                            <p>Neighbours kept coming back, so Mia and Leo rented a small shop with four tables.</p>
+                        </li>
+                        <li>
+                            <p class="label mb-1">Step 3</p>
+                            <h5>Snacks from the oven</h5>
+                            <p>Leo added croissants and muffins that smell great at breakfast time.</p>
+                        </li>
+                        <li>
+                            <p class="label mb-1">Step 4</p>
+                            <h5>A website</h5>
+                            <p>Customers asked for a menu they could read at home. The first page showed nothing when
+                                someone pressed Cold,
+                                because one class name was spelled wrongly. They fixed it, and now the page is yours to
+                                build on.</p>
+                        </li>
+                    </ol>
+                </div>
+                <footer class="py-4 text-center">&copy; <span id="year"></span> Whiskers Cafe. A pretend cafe built
+                    with HTML,
+                    CSS,
+                    Bootstrap and JavaScript.</footer>
 
-                    // Footer year
-                    document.getElementById('year').textContent = new Date().getFullYear();
+                // Footer year
+                document.getElementById('year').textContent = new Date().getFullYear();
 </body>
 
 </html>

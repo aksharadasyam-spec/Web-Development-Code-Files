@@ -8,6 +8,166 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Codingal colours, font and the frame of the page. Dark mode later only changes these variables */
+        :root {
+            --bg: #ffffff;
+            --tint: #fff6f5;
+            --text: #333333;
+            --muted: #666666;
+            --line: #d8dde6;
+            --orange: #ff5a43;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 72px;
+        }
+
+        body {
+            padding-top: 56px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Montserrat', Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        .navbar-brand {
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.15;
+            letter-spacing: -1px;
+        }
+
+        .label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .hl {
+            box-shadow: inset 0 -0.25em var(--orange);
+        }
+
+        .rule {
+            border-top: 1px solid var(--line);
+        }
+
+        .navbar {
+            background: var(--bg);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .navbar-light .navbar-brand,
+        .navbar-light .navbar-nav .nav-link,
+        .navbar-light .navbar-nav .nav-link:hover {
+            color:
+                var(--text);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .navbar-light .navbar-nav .nav-link.active {
+            color: var(--text);
+            box-shadow: inset 0 -3px var(--orange);
+        }
+
+        .btn {
+            border-radius: 8px;
+            font-weight: 600;
+            padding: 10px 28px;
+        }
+
+        .btn-primary {
+            background: var(--orange);
+            border-color: var(--orange);
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background: #e04535;
+            border-color: #e04535;
+        }
+
+        .btn-outline-primary {
+            border-color: var(--orange);
+            color: var(--orange);
+            background: var(--bg);
+        }
+
+        .btn-outline-primary:hover {
+            background: #ffedeb;
+            border-color: var(--orange);
+            color: var(--orange);
+        }
+
+        header {
+            background: var(--tint);
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+        }
+
+        /* About text and project pictures */
+        .big {
+            font-size: 1.5rem;
+            line-height: 1.5;
+        }
+
+        .project img {
+            border: 1px solid var(--line);
+            border-radius: 8px;
+        }
+
+        .project:hover img {
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+        }
+
+        .project p {
+            color: var(--muted);
+        }
+
+        .project .label {
+            padding-left: 8px;
+            border-left: 4px solid var(--orange);
+        }
+
+        /* journey timeline */
+        .timeline li {
+            padding: 0 0 24px 24px;
+            border-left: 4px solid var(--orange);
+        }
+
+        .timeline li:nth-child(2) {
+            border-color: #1f95f2;
+        }
+
+        .timeline li:nth-child(3) {
+            border-color: #4aaf50;
+        }
+
+        .timeline li:nth-child(4) {
+            border-color: #febf05;
+        }
+
+        .timeline p {
+            margin: 0;
+            color: var(--muted);
+        }
+    </style>
 </head>
 
 <body>
@@ -49,6 +209,120 @@
                 </div>
             </div>
         </header>
+        <section id="about" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">About</p>
+                    </div>
+                    <div class="col-md-9">
+                        <p class="big">I like turning small, annoying problems into working games, apps and websites. I
+                            started
+                            with Scratch, moved to App Inventor, then learned HTML and CSS, and now I use JavaScript to
+                            make my
+                            pages react.</p>
+                        <p class="mt-4"><span class="label">Fun fact</span><br>I am colour blind, so I always check my
+                            colours
+                            twice. My hair is messy because I never learned how to comb it.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="journey" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Journey</p>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-4">How I got here</h2>
+                        <ol class="timeline list-unstyled">
+                            <li>
+                                <p class="label mb-1">Step 1</p>
+                                <h5>Scratch</h5>
+                                <p>Snapped blocks together to amke my own Pacman game</p>
+                            </li>
+                            <li>
+                                <p class="label mb-1">Step 2</p>
+                                <h5>App Inventor</h5>
+                                <p>Built a phone app with Sign Up and Log In screens</p>
+                            </li>
+                            <li>
+                                <p class="label mb-1">Step 3</p>
+                                <h5>HTML and CSS</h5>
+                                <p>Built web pages with headings, colours and a Bootstrap slideshow.</p>
+                            </li>
+                            <li>
+                                <p class="label mb-1">Step 4</p>
+                                <h5>JavaScript</h5>
+                                <p>Made pages react to clicks; like my To-Do List. My filter showed nothing until I
+                                    spotted one
+                                    misspelled class name.</p>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- project cards. the filter buttons and the Details buttons -->
+        <section id="projects" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Projects</p>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-4">Things I have built</h2>
+                        <div class="row">
+                            <div class="col-md-6 mb-5 project scratch">
+                                <img src="images/pacman.jpg" class="img-fluid mb-3"
+                                    alt="Pacman game in Scratch: Pacman, pills and three ghosts, with the blocks that change the score and lives"
+                                    loading="lazy">
+                                <p class="label mb-1">Game &middot; Scratch</p>
+                                <h5>Pacman</h5>
+                                <p>Problem: I wanted a game I could play with my friends. Fix: a Pacman maze where pills
+                                    add to
+                                    my score and three ghosts cost me lives. Result: my whole class plays it.</p>
+                            </div>
+                            <div class="col-md-6 mb-5 project appinventor">
+                                <img src="images/healthy-choice.jpg" class="img-fluid mb-3"
+                                    alt="HealthyChoice app in MIT App Inventor: a Log In screen with username and password boxes, and the blocks that check the password"
+                                    loading="lazy">
+                                <p class="label mb-1">App &middot; MIT App Inventor</p>
+                                <h5>HealthyChoice App</h5>
+                                <p>Problem: I wanted an app that knows who I am. Fix: Sign Up and Log In screens that
+                                    open my
+                                    Home screen. Result: only the right password lets me in.</p>
+                            </div>
+                            <div class="col-md-6 mb-5 project web">
+                                <img src="images/animal-safari.jpg" class="img-fluid mb-3"
+                                    alt="My Animal Safari page: a navbar with Forest, Ocean and Desert links above a green Forest slide with arrows and dots"
+                                    loading="lazy">
+                                <p class="label mb-1">Page &middot; HTML, CSS, Bootstrap</p>
+                                <h5>My Animal Safari</h5>
+                                <p>Problem: my animal facts sat on one long page. Fix: a slideshow of three habitats and
+                                    a menu
+                                    that follows me down the page. Result: friends find each habitat in one tap.</p>
+                            </div>
+                            <div class="col-md-6 mb-5 project web">
+                                <img src="images/todo-list.jpg" class="img-fluid mb-3"
+                                    alt="To-Do List app: a text box and Add button above a list of tasks, each with a Delete button"
+                                    loading="lazy">
+                                <p class="label mb-1">App &middot; HTML, JavaScript</p>
+                                <h5>To-Do List App</h5>
+                                <p>Problem: I forgot my homework tasks. Fix: a list where I type a task, press Add, and
+                                    press
+                                    Delete when it is done. Result: I finish my list every evening.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- footer -->
     </main>
     <footer class="py-4 text-center">&copy; <span id="year"></span>Akshara. Built with HTML, CSS, Bootstrap and
         JavaScript.
