@@ -236,6 +236,20 @@
         body.dark .navbar-toggler-icon {
             filter: invert(1);
         }
+
+        .form-control {
+            background: var(--bg);
+            color: var(--text);
+            border: 1px solid var(--line);
+            border-radius: 4px;
+        }
+
+        .form-control:focus {
+            background: var(--bg);
+            color: var(--text);
+            border-color: var(--orange);
+            box-shadow: 0 0 0 3px rgba(255, 90, 67, 0.3);
+        }
     </style>
 </head>
 
@@ -385,6 +399,40 @@
                                     Delete when it is done. Result: I finish my list every evening.</p>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Contact </p>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-3">Say hello</h2>
+                        <p class="mb-4">Want to ask a question or share an idea? <strong>How it works:</strong> 1. Fill
+                            in the form. 2. Press Send message ready. Press send message. 3. Your email app opens with
+                            your messages ready. Press send there and it reaches me. This page never stores what you
+                            type.</p>
+                        <form id="form" class="col-lg-8 px-0" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="label">Name</label>
+                                <input class="form-control" id="name">
+                                <div class="invalid-feedback">Enter at least 2 letters.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="label">Email</label>
+                                <input class="form-control" id="email">
+                                <div class="invalid-feedback">Enter a valid email address.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="label">Message</label>
+                                <textarea class="form-control" id="message" rows="3"></textarea>
+                                <div class="invalid-feedback">Enter at least 10 characters.</div>
+                            </div>
+                            <button class="btn btn-primary">Send message</button>
+                        </form>
                     </div>
                 </div>
             </div>
